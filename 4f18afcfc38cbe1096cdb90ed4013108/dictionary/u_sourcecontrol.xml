@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="cbfba70bc3ccbe1096cdb90ed40131b2" label="SourceControl" max_length="40" name="u_sourcecontrol" type="collection">
+        <element attributes="encode_utf8=false" label="Requester" max_length="32" name="u_requester" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Item" max_length="125" name="u_item" type="string"/>
+        <index name="index">
+            <element name="u_requester"/>
+        </index>
+    </element>
+</database>
